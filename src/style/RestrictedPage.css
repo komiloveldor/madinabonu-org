@@ -1,0 +1,97 @@
+.RestrictedPageImg {
+
+    background-position: 38% center;
+    background: url(../../public/images/RestrictedPage/Photo.jpg) no-repeat;
+
+}
+
+.RestrictedPageImg h2 {
+    margin-left: 610px;
+    padding-top: 200px;
+    font-size: 45px;
+
+}
+
+.text-3 {
+
+    margin-top: -100px;
+}
+
+.RestrictedPage-home {
+    width: 390px;
+    height: 70px;
+    background: rgb(255, 255, 255) no-repeat;
+
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+    display: flex;
+    margin-left: 570px;
+    padding-top: 100px;
+    justify-content: center;
+    color: #4D5053;
+    gap: 10px;
+}
+
+.RestrictedPage-home a {
+    text-decoration: none;
+}
+
+
+
+
+.RestrictedPage-text {
+  background: #F4F0EC;
+  padding: 60px 80px;
+  border-radius: 30px;
+  text-align: center;
+  max-width: 600px;
+  width: 100%;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  margin-left: 380px;
+  margin-top: 180px;
+}
+
+
+.RestrictedPage-text h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+  color: #2c2c2c;
+}
+
+
+.RestrictedPage-text p {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+
+.RestrictedPage-text input {
+  width: 100%;
+  border: none;
+  border-bottom: 2px solid #888;
+  background: transparent;
+  padding: 10px 5px;
+  font-size: 16px;
+  outline: none;
+  margin-bottom: 30px;
+}
+
+
+.RestrictedPage-text button {
+  background: #1f2a35;
+  color: #fff;
+  border: none;
+  padding: 14px 35px;
+  font-size: 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+
+.RestrictedPage-text button:hover {
+  background: #2e3c4a;
+  transform: translateY(-2px);
+}

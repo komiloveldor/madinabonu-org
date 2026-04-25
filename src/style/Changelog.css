@@ -1,0 +1,71 @@
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+.ChangelogImg {
+
+    background-position: 38% center;
+    background: url(../../public/images/changelog/Photo.jpg) no-repeat;
+
+
+}
+
+.ChangelogImg h2 {
+    margin-left: 630px;
+    padding-top: 200px;
+    font-size: 50px;
+
+}
+
+.text-1 {
+
+    margin-top: -100px;
+}
+
+.Changelog-home {
+    width: 390px;
+    height: 50px;
+    background: rgb(255, 255, 255) no-repeat;
+
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+    display: flex;
+    margin-left: 570px;
+    padding-top: 100px;
+    justify-content: center;
+    color: #4D5053;
+    gap: 10px;
+}
+
+.Changelog-home a {
+    text-decoration: none;
+}
+
+.Changelog-cards {
+
+    width: 1201px;
+    height: 327px;
+    display: flex;
+
+    margin-top: 200px;
+    background-color: #F4F0EC ;
+    border-radius: 60px;
+margin-left: 170px;
+
+}
+
+.Changelog-cards h2 {
+    font-size: 50px;
+    margin-left: 390px;
+    padding-top: 130px;
+}
+
+.Changelog-cards h3 {
+    font-size: 22px;
+    margin-top: 20px;
+    margin-left: 50px;
+    color: #4D5053;
+    padding-top: 130px;
+}

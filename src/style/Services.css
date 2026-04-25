@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "DM Serif Display", serif;
+    font-family: "Jost", sans-serif;
+}
+
+.ServicesImg {
+
+    background: url(../../public/images/Images.png) no-repeat;
+    background-position: 38% center;
+
+
+}
+
+.ServicesImg h2 {
+    margin-left: 710px;
+    padding-top: 200px;
+    font-size: 50px;
+
+}
+
+.text {
+
+    margin-top: -100px;
+}
+
+.Services-home {
+    width: 300px;
+    height: 50px;
+    background: rgb(255, 255, 255) no-repeat;
+
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+    display: flex;
+    margin-left: 650px;
+    padding-top: 100px;
+    justify-content: center;
+    color: #4D5053;
+    gap: 10px;
+}
+
+.Services-home a {
+    text-decoration: none;
+}
+
+
+
+
+
+.services-cards {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px 30px;
+  margin-top: 15px;
+}
+
+.services-cards > div {
+  text-align: center;
+  padding: 40px 25px;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+.services-cards h2 {
+  font-size: 25px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #292F36;
+}
+
+.services-cards p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #4D5053;
+  margin-bottom: 25px;
+}
+
+.services-cards h3 {
+  font-size: 18px;
+  font-weight: 500;
+  color: #4D5053;
+  cursor: pointer;
+}
+
+.services-cards > div:hover {
+  background: #F4F0EC;
+}
+
+
+
+
+
+
+
+
