@@ -1,0 +1,89 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 1920px;
+    height: 2660px;
+    margin: 0 auto;
+    background: grey;
+}
+.Teachers{
+    background: #FFFFFF;
+}
+.Navbar{
+    display: flex;
+    gap: 3pc;
+    margin-left: 25pc;
+}
+.nav-list{
+    display: flex;
+    gap: 1pc;
+    transform: translate(0, 20px);
+    margin-left: 12pc;
+}
+.nav-search{
+    transform: translate(0, 20px);
+}
+.hero{
+    width: 1920px;
+    height: 356px;
+    background: url(../teacherImages/foto.jpg)  no-repeat  ;
+}
+.professional{
+    width: 503px;
+    height: 178px;
+    justify-content: center;
+    padding-top: 48px;
+    text-align: center;
+    background: #FFFFFF;
+    border-top-left-radius: 37px;
+    border-top-right-radius: 37px;
+    
+}
+.professional-wrapper{
+    padding-top: 178px;
+    padding-left: 706.5px;
+    align-items: center;
+}
+.professional h3{
+    font-size: 50px;
+}
+.professional p{
+    font-size: 22px;
+}
+
+.ustozlar-top{
+    margin-top: 12pc;
+    display: flex;
+    gap: 1pc;
+    justify-content: center;
+}
+.ustozlar-top h1{
+    text-align: center;
+}
+.ustozlar-top h5{
+    text-align: center;
+    color: #4D5053;
+}
+.ustozlar-bottom{
+    display: flex;
+    gap: 1pc;
+    justify-content: center;
+    margin-top: 2pc;
+}
+.ustozlar-bottom h1{
+    text-align: center;
+}
+.ustozlar-bottom h5{
+    color: #4D5053;
+    text-align: center;
+}
+.ustozlar-social-media{
+    margin-top: 7px;
+    justify-content: center;
+    display: flex;
+    gap: 2pc;
+}
+

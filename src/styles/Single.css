@@ -1,0 +1,273 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 1920px;
+    height: 5071px;
+    margin: 0 auto;
+    background: grey;
+}
+.Single{
+    width: 1920px;
+    height: 5071px;
+    background: #FFFFFF;
+}
+.Navbar{
+    display: flex;
+    gap: 3pc;
+    margin-left: 25pc;
+}
+.nav-list{
+    display: flex;
+    gap: 1pc;
+    transform: translate(0, 20px);
+    margin-left: 12pc;
+}
+.nav-search{
+    transform: translate(0, 20px);
+}
+.hero{
+    width: 1920px;
+    height: 356px;
+    background: url(../singleImages/single-foto.png)  no-repeat  ;
+}
+.professional{
+    width: 503px;
+    height: 178px;
+    justify-content: center;
+    padding-top: 48px;
+    text-align: center;
+    background: #FFFFFF;
+    border-top-left-radius: 37px;
+    border-top-right-radius: 37px;
+    
+}
+.professional-wrapper{
+    padding-top: 178px;
+    padding-left: 706.5px;
+    align-items: center;
+}
+.professional h3{
+    font-size: 50px;
+}
+.professional p{
+    font-size: 22px;
+}
+.info{
+    margin-left: 359.5px;
+    margin-top: 8pc;
+    width: 1201px;
+    height: 689px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.john h2{
+    font-size: 50px;
+    color: #292F36;
+}
+.john h1{
+    font-size: 22px;
+    color: #4D5053;
+    margin-top: 1pc;
+}
+.john p{
+    margin-top: 1pc;
+    font-size: 22px;
+    color: #4D5053;
+}
+.john-email{
+    margin-top: 1pc;
+    display: flex;
+    gap: 2pc;
+}
+.john-email h6{
+    margin-top: 20px;
+}
+.single-social-media{
+    display: flex;
+    gap: 3pc;
+    margin-top: 1pc;
+}
+.biography{
+    width: 1920px;
+}
+.biography-top{
+    width: 1201px;
+    height: 291px;
+    margin-left: 359.5px;
+}
+.biography-top h2{
+    font-size: 50px;
+}
+.biography-top p{
+    margin-top: 1pc;
+    font-size: 22px;
+    margin-top: 1pc;
+}
+.biography-image{
+    margin-top: 1pc;
+    display: block;
+}
+.biography-bottom{
+    margin-top: 1pc;
+    width: 1920px;
+    margin-left: 359.5px;
+    display: flex;
+    gap: 9pc;
+}
+.biography-bottom h3{
+    font-size: 25px;
+}
+.biography-bottom p{
+    font-size: 22px;
+    margin-top: 1pc;
+}
+.biography-right-website{
+    width: 527px;
+    height: 193px;
+    background: #F4F0EC;
+   align-items: center;
+  justify-content: center;
+    border-radius: 18px;
+    padding-left: 1pc;
+    margin-top: 1pc;
+    padding-top: 2pc;
+}
+.website-app{
+    display: flex;
+    gap: 7pc;
+}
+.website-app h3{
+    font-size: 18px;
+}
+.website-app-button{
+     width: 44px;
+     height: 44px;
+     border-radius: 50px;
+     font-size: 22px;
+}
+.biography-count{
+    margin-top: 2pc;
+    width: 528px;
+    height: 75px;
+    border: 1px solid #CDA274;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    padding-left: 1pc;
+    gap: 12pc;
+}
+.biography-count button{
+    width: 44px;
+    height: 47px;
+    border-radius: 50px;
+    background: #F4F0EC;
+}
+
+.team-Member{
+    width: 1920px;
+    text-align: center;
+    height: 968px;
+    margin-top: 5pc;
+    background: #F4F0EC;
+}
+.team-Member h4{
+    padding-top: 12pc;
+    font-size: 50px;
+}
+.team-Member-cont{
+    margin-top: 2pc;
+    display: flex;
+    gap: 2pc;
+    align-items: center;
+    justify-content: center;
+}
+.team-Member-cont h5{
+    margin-top: 6pc;
+}
+.singlePage{
+    width: 284px;
+    height: 433px;
+    background: #FFFFFF;
+    border-radius: 25px;
+}
+.singlePage h2{
+    margin-top: 2pc;
+    font-size: 22px;
+    color: #292F36;
+}
+.singlePage h1{
+    font-size: 22px;
+    color: #4D5053;
+}
+.team-Member-social-media{
+    display: flex;
+    justify-content: center;
+    gap: 2pc;
+    margin-top: 6pc;
+}
+.contact-line{
+    margin-top: 12pc;
+    text-align: center;
+}
+.contact-line h2{
+    font-size: 50px;
+}
+.underline{
+    transform: translate(-5pc, 0);
+    position: relative;
+    display: inline-block;
+}
+.underline::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -30px;
+    height: 2px;
+    width: 300px;
+    background-color: black;
+}
+.contact-line h3{
+    transform: translate(0, 12pc);
+    color: #CDA274;
+    font-size: 18px;
+}
+.message-line{
+    transform: translate(-18pc, 0);
+    margin-top: 5pc;
+    position: relative;
+    display: inline-block;
+}
+.message-line::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -120px;
+    height: 2px;
+    width: 800px;
+    background-color: black;
+}
+.underline-chiziq{
+    display: flex;
+    gap: 28pc;
+    justify-content: center;
+    align-items: center;
+}
+.contact-button{
+    border-radius: 18px;
+    width: 220px;
+    height: 75px;
+    background: black;
+    color: #FFFFFF;
+    margin-top: 15pc;
+    gap: 1pc;
+}
+.vector-img{
+    padding-left: 2pc;
+}
+
+
+
